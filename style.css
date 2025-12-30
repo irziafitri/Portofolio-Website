@@ -1,0 +1,57 @@
+html,
+body{
+    overflow-x:hidden;
+}
+
+#container-projects .container {
+  margin-top: -250px; 
+  padding-top: 0;
+}
+
+#container-projects .jumbotron{
+  padding-top: 4rem;
+  padding-bottom: 260px;
+  position: relative;
+  margin-bottom: 0;
+  background-color: #eb8bde93;
+  
+}
+
+#container-projects .jumbotron svg {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+
+}
+
+#container-projects p {
+  text-align: justify;
+  text-justify: inter-word;
+  line-height: 1.8;
+}
+
+.card {
+  background-color: #eb8bde93;
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+#container-about{
+  padding-top: 0px;
+  padding-bottom: 40px;
+  position: relative;
+  margin-bottom: 0;
+  background-color: #eb8bde93;
+}
+
+#container-about p {
+  text-align: justify;
+  text-justify: inter-word;
+  line-height: 1.8;
+}
+
+.theme-bg {
+    background-color: #b941a9be;
+  }
